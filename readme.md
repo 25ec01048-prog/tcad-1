@@ -1,21 +1,5 @@
 # TCAD Exercise – 25ec01021 & 25ec01048
 
-EC2L104 – Introduction to EDA Tools | Synopsys Sentaurus TCAD
-65 nm node STI n-MOSFET: structure, equilibrium analysis, mesh study, I-V characteristics, physics checks, breakdown and parameter variation.
-
-## Repository Layout
-
-| Path | Contents |
-|------|----------|
-| `MOSFET/`, `MOSFET.gzp` | Sentaurus Workbench project (SDE, Sentaurus Device, Visual files) |
-| `q1*.png` – `q9*.png` | Screenshots and plots for E1–E9 |
-| `q5.py`, `q6.py` | Python scripts for E5 and E6 |
-| `q5.csv`, `q6.csv`, `q6_1.csv` | Data exported from the lab PC |
-| `e10/`, `q10/`, `q102/` | E10 parameter-variation data, plots and scripts |
-| `q9/`, `tmp/` | Working folders |
-| `SWB_layout2_*`, `gbookmarks_*` | Workbench layout and bookmark files |
-
----
 
 ## E1 – Structure
 
@@ -83,17 +67,17 @@ Transfer curve with and without Enormal and HighFieldSaturation.
 
 ## E10 – Parameter Variation
 
-Variation of gate oxide thickness (`tox`) and fixed oxide charge (`Qf`) using the roll-number formulas. Data, plots and scripts are in `e10/`, `q10/` and `q102/`.
+Variation of gate oxide thickness (`tox = 9.28nm`) and fixed oxide charge (`Qf = 4.28e10`) using the roll-number formulas. Data, plots and scripts are in `e10/`
 
 | tox | ID,on (VDS=0.4 V, VGS=1.5 V) | ID,off (VDS=0.4 V, VGS=0 V) | VTH (V) | Vbreakdown (V) |
 |-----|------|------|------|------|
-| 5 nm (default) | | | | |
-| your value | | | | |
+| 5 nm (default) | 0.00032 A| 8.21e-06 A| 0.056 V| 0.53 V|
+| 9.28nm | 0.00011 A |7.72e-06 A| 0.064 V| 0.95 V|
 
 | Qf (cm⁻²) | ID,on (VDS=0.4 V, VGS=1.5 V) | ID,off (VDS=0.4 V, VGS=0 V) | VTH (V) | Vbreakdown (V) |
 |-----|------|------|------|------|
-| 0 (default) | | | | |
-| your value | | | | |
+| 0 (default) |  0.00032 A | 8.21e-06 A | 0.53 V | 0.056 V|
+| 4.28e10 |  0.000319 A| 6.48e-06 A| 0.55 V  | 0.065 V|
 
 ---
 
