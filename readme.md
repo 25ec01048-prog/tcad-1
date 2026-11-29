@@ -71,8 +71,8 @@ Variation of gate oxide thickness (`tox = 9.28nm`) and fixed oxide charge (`Qf =
 
 | tox | ID,on (VDS=0.4 V, VGS=1.5 V) | ID,off (VDS=0.4 V, VGS=0 V) | VTH (V) | Vbreakdown (V) |
 |-----|------|------|------|------|
-| 5 nm (default) | 0.00032 A| 8.21e-06 A| 0.056 V| 0.53 V|
-| 9.28nm | 0.00011 A |7.72e-06 A| 0.064 V| 0.95 V|
+| 5 nm (default) | 0.00032 A| 8.21e-06 A| 0.53 V| 0.056 V|
+| 9.28nm | 0.00011 A |7.72e-06 A|  0.95 V |0.064 V|
 
 | Qf (cm⁻²) | ID,on (VDS=0.4 V, VGS=1.5 V) | ID,off (VDS=0.4 V, VGS=0 V) | VTH (V) | Vbreakdown (V) |
 |-----|------|------|------|------|
